@@ -1,0 +1,9 @@
+Cycle rickshaw by AryPadli
+https://sketchfab.com/3d-models/cycle-rickshaw-704a942b531846bfbbfa067c24d501a5
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes: display floor removed, WebP textures, Meshopt compression and interactive canopy color.
+Fonts: Mukta, Baloo 2, Yatra One, Palanquin Dark (OFL).
+Three.js and Lenis licenses in vendor/.
+Andong, pengayuh, Tugu Jogja and Malioboro illustrations generated with OpenAI ImageGen.
+
+Taman Sari and Gudeg illustrations generated with OpenAI ImageGen.

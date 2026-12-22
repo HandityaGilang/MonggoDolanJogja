@@ -1,0 +1,38 @@
+[
+  {
+    "file": "assets/fonts/Baloo2-800-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Baloo2-800-latin.woff2",
+    "bytes": 18632,
+    "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7"
+  },
+  {
+    "file": "assets/fonts/Mukta-400-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Mukta-400-latin.woff2",
+    "bytes": 20480,
+    "sha256": "510168c767781af2e91c8c62b29baef5673b3b00445e9ab97fc2d0cdc99fd8c3"
+  },
+  {
+    "file": "assets/fonts/Mukta-700-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Mukta-700-latin.woff2",
+    "bytes": 21604,
+    "sha256": "1907b5bc922c15f4eb0543ea00704cb366745b913656dd3264d5e6db03e1e276"
+  },
+  {
+    "file": "assets/fonts/PalanquinDark-700-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/PalanquinDark-700-latin.woff2",
+    "bytes": 18824,
+    "sha256": "2c83b448afb8398f6ff0f1d684f125b13e0889b05c5041bb8ff4eb680a892089"
+  },
+  {
+    "file": "assets/fonts/YatraOne-400-devanagari.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/YatraOne-400-devanagari.woff2",
+    "bytes": 72032,
+    "sha256": "cb28c77b0f4ae362a453c3031302e2264fb31e4f3f67d538fff7af8f9a61b336"
+  },
+  {
+    "file": "assets/fonts/YatraOne-400-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/YatraOne-400-latin.woff2",
+    "bytes": 15656,
+    "sha256": "86e1ebd67675aec3c0420d8367a36221e97180dc5c359f7a9b2fa1512237f711"
+  }
+]

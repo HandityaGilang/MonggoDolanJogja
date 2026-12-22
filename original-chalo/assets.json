@@ -1,0 +1,92 @@
+[
+  {
+    "file": "assets/chalo-tuktuk.glb",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/chalo-tuktuk.glb",
+    "bytes": 4064764,
+    "sha256": "1e11d7c1cb9ea4147e3dc9f1bd69c053aa7f7bacd906d55e13659b650e390dca"
+  },
+  {
+    "file": "assets/cut/driver.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/driver.webp",
+    "bytes": 151978,
+    "sha256": "b5bae43c75b66dd0a643b1525f163d8db8a28996d46caf46801710805277ec20"
+  },
+  {
+    "file": "assets/cut/elephant.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/elephant.webp",
+    "bytes": 247268,
+    "sha256": "8f281692d013326f2ed5c324c06796f3e5ec8e8cfadc7910858cd70f744f7d46"
+  },
+  {
+    "file": "assets/cut/horn-ok.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/horn-ok.webp",
+    "bytes": 131458,
+    "sha256": "a2a0e9236899d98fad41053c95983b2ef6081f4011a4d5caf6a6925c61e740bb"
+  },
+  {
+    "file": "assets/cut/lotus-band.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/lotus-band.webp",
+    "bytes": 175970,
+    "sha256": "d559043ff944569af6cb4d29bc3275947f9a32d321c5c1bf594416254ac9f1e8"
+  },
+  {
+    "file": "assets/cut/mandala.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/mandala.webp",
+    "bytes": 523944,
+    "sha256": "1251a902f0b0aec0abcc42b6598f8250056d611d134eb409881b6cd29ad71fee"
+  },
+  {
+    "file": "assets/cut/peacock.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/cut/peacock.webp",
+    "bytes": 145466,
+    "sha256": "bced6d5652eae60efe497b91159bf5a685dd05d1b05803d5d73f48b12ffeb40f"
+  },
+  {
+    "file": "assets/fonts/Baloo2-800-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Baloo2-800-latin.woff2",
+    "bytes": 18632,
+    "sha256": "3e36c57e37bda5b5f28cf10636d6d3aed4de5250df923f1b203b64ad857c79a7"
+  },
+  {
+    "file": "assets/fonts/Mukta-400-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Mukta-400-latin.woff2",
+    "bytes": 20480,
+    "sha256": "510168c767781af2e91c8c62b29baef5673b3b00445e9ab97fc2d0cdc99fd8c3"
+  },
+  {
+    "file": "assets/fonts/Mukta-700-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/Mukta-700-latin.woff2",
+    "bytes": 21604,
+    "sha256": "1907b5bc922c15f4eb0543ea00704cb366745b913656dd3264d5e6db03e1e276"
+  },
+  {
+    "file": "assets/fonts/PalanquinDark-700-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/PalanquinDark-700-latin.woff2",
+    "bytes": 18824,
+    "sha256": "2c83b448afb8398f6ff0f1d684f125b13e0889b05c5041bb8ff4eb680a892089"
+  },
+  {
+    "file": "assets/fonts/YatraOne-400-devanagari.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/YatraOne-400-devanagari.woff2",
+    "bytes": 72032,
+    "sha256": "cb28c77b0f4ae362a453c3031302e2264fb31e4f3f67d538fff7af8f9a61b336"
+  },
+  {
+    "file": "assets/fonts/YatraOne-400-latin.woff2",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/fonts/YatraOne-400-latin.woff2",
+    "bytes": 15656,
+    "sha256": "86e1ebd67675aec3c0420d8367a36221e97180dc5c359f7a9b2fa1512237f711"
+  },
+  {
+    "file": "assets/photo/jaipur.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/photo/jaipur.webp",
+    "bytes": 207318,
+    "sha256": "fd21db4b0d132e45b52c2521a3b828427dac5b056d9fd1f6fedb1ccabbbeb891"
+  },
+  {
+    "file": "assets/photo/market.webp",
+    "url": "https://media.prettysites.io/products/chalo/v1/assets/photo/market.webp",
+    "bytes": 250238,
+    "sha256": "33a46a7e9b790fa268e9a0c9455c36a14ec7e5beb7718f202a74441d8ce5d4fd"
+  }
+]

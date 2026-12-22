@@ -1,0 +1,7 @@
+3D model: "Street-Art Tuk-Tuk" by FlockyGame
+https://sketchfab.com/3d-models/street-art-tuk-tuk-1252e7c0a4874538875bb91739a34897
+Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Optimised (meshopt, WebP textures) and recoloured in the page shader.
+Keep the visible credit line on the page.
+
+Fonts: Baloo 2, Mukta, Palanquin Dark, Yatra One, SIL Open Font License 1.1 (OFL-*.txt).
+Images: generated for PrettySites; the people shown are invented.
